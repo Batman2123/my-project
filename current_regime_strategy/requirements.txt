@@ -1,0 +1,12 @@
+yfinance
+pandas
+numpy
+polygon
+scikit-learn
+xgboost
+tqdm
+lightgbm
+catboost
+joblib
+matplotlib
+seaborn

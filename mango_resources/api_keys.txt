@@ -1,0 +1,21 @@
+For all of these, go to pricing or plan tabs to see what you have access to.
+
+Fred API (for Macroeconomic Indicators):
+User: nzr1@williams.edu
+Pw: Mb316210!?!?!?
+API Key: c4ac897a9e9b63d25065ed95c639dcaa
+
+Financial Modeling Prep (for recent news):
+User: nzr1@williams.edu
+Pw: RodiNathan613!
+API Key: giNSYIuVR1KgfjlQCEWmkYybAx6ZgssO
+
+Polygon.io (most useful, for intraday prices):
+User: nzr1@williams.edu
+Pw: Mb316210!?!?!?
+API Key: GMRQHuE0R2B3QxyG07k5kqqADUro8T66
+
+Don't need Alpaca yet...
+
+
+

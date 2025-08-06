@@ -1,0 +1,46 @@
+Mango Meeting
+
+Methodology:
+-An investment team must have:
+-A strong philosophy based on commitment to a set of beliefs
+-A clear approach in translating uncertainty into an appropriate risk/return trade-off
+-A comprehensive investment process from beginning to end
+
+4 Parts of Quantitative Equity Portfolio Management:
+-Alpha Model: predicts the relative returns of stocks within a specified investment
+-Risk Model: Estimates the risks of individual stocks and the return correlations among different stocks
+-Portfolio Construction Methodology: combines both return forecasts and risk forecasts o form an optimal portfolio
+-Portfolio Implementation: process set in place to execute trades
+
+Examples of Alpha Models:
+-Momentum: if a stock did well yesterday, it will do good today
+-Mean reversion: today's losers are tomorrow's winners
+-etc.
+-The trick is finding out if a stock will go up, when, and why. What has it statistically done in the past?
+
+Machine Learning Models: what is the best at predicting during certain conditions?
+-XGboost
+-Adaboost
+-Random forest
+-Neural networks
+-gradient boost
+-Light gradient boost
+-Catboost
+-Etc.
+
+APIs:
+-FRED
+-FMP
+-Alpaca
+-Polygon.io
+
+Git:
+-DOCUMENT YOUR WORK!!!!!!!!!!!!!!!!!!!!!!!!!
+
+Resources (find free pdfs online):
+1. Trading and Exchanges: Market Microstructure For Practitioners (try to skim through as much as you can)
+2. Quant: Quantitative Equity Portfolio Management by Edward E. Qian, Ronald H. Hua, and Eric H. Sorensen (read Alpha model chapter)
+3. ML and Statistics: Statquest on youtube (don't have to do immediately, if you are going to use a model, watch the videos on it
+before you make the script)
+
+
